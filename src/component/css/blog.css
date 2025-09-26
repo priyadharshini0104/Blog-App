@@ -1,0 +1,48 @@
+.blogs {
+  text-align: center;
+  padding: 40px;
+  background: #fffaf0;
+}
+
+.blogs h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e63946;
+}
+
+.blog-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: scale(1.05);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.blog-card h3 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.blog-card p {
+  padding: 0 15px 15px;
+  color: #555;
+  font-size: 0.9rem;
+}
